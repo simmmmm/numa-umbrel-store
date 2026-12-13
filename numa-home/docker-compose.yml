@@ -6,7 +6,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   server:
-    image: ghcr.io/simmmmm/numa-home:0.56.0-home.2@sha256:0acc21994aba801bd6846cda358936b0d50ba1377e57f0498f47c5460dbd15dd
+    image: ghcr.io/simmmmm/numa-home:0.56.0-home.3@sha256:76ec3d0b8c2b0d1423bca7c0498e7b52c21148ff8a22f222ed83dc7f4382b7ff
     user: "1000:1000"
     restart: on-failure
     environment:
